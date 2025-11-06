@@ -9,7 +9,9 @@ app = FastAPI(title="AutoReg OCR API", version="0.1.0")
 
 class OCRResponse(BaseModel):
     vin: Optional[str]
+    pin: Optional[str]                  
     registration_number: Optional[str]
+    engine_number: Optional[str]        
     owner_name: Optional[str]
     raw_text_preview: Optional[str]
 
