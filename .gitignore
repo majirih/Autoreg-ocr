@@ -1,1 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
 .venv/
+
+# Output files
+out.json
+registry.csv
+*.log
+
+# OS stuff
+.DS_Store
+Thumbs.db

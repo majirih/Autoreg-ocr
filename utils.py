@@ -33,7 +33,7 @@ def _preprocess(im: Image.Image) -> Image.Image:
     # 1) convert to L (grayscale) + autocontrast to pop text
     g = ImageOps.autocontrast(im.convert("L"))
     # 2) small median denoise to kill speckles
-    g = g.filter(ImageFilter.MesdianFilter(size=3))
+    g = g.filter(ImageFilter.MedianFilter(size=3))
     # 3) light unsharp to crisp edges
     g = g.filter(ImageFilter.UnsharpMask(radius=1, percent=120, threshold=3))
     # return back as 3-channel RGB
